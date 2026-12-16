@@ -1,0 +1,15 @@
+module.exports={
+    User:require('./user.model'),
+    Category:require('./category.model'),
+    SubCategory:require('./subCategory.model'),
+    Product:require('./product.model'),
+    Cart:require('./cart.model'),
+    Order:require('./order.model'),
+    Testimonial:require('./testimonial.model'),
+    Message:require('./message.model'),
+    Faq:require('./faq.model'),
+    Page:require('./page.model'),
+    Home:require('./home.model'),
+    About:require('./about.model'),
+    Setting:require('./setting.model')
+};
